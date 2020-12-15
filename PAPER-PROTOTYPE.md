@@ -12,3 +12,7 @@ Design ideeën van Lisa:
 ![lisa image 1](https://i.imgur.com/zzuJZEy.jpg)
 ![lisa image 2](https://i.imgur.com/GbS3dJV.jpg)
 ![lisa image 3](https://i.imgur.com/0nGAjuj.jpg)
+
+Design ideeën van Tom:
+
+![tom image 1](https://i.imgur.com/olGpa7o.png)
