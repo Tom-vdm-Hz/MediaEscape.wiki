@@ -1,4 +1,4 @@
-Tijdens de eerste week (07-12-2020 t/m 11-12-2020) van het project hebben we ons eerste idee van het spel uitgewerkt op Miro, van deze uitwerking hebben 
+Tijdens de eerste week (07-12-2020 t/m 11-12-2020) van het project hebben we ons eerste idee van het spel uitgewerkt op Miro, van deze uitwerking hebben we een paper prototype gemaakt en deze op basisschool De Regenboog gepresenteerd en feedback over gevraagd.
 
 Storyboard van het eerste idee voor onze game:
 ![Storyboard eerste idee](https://i.imgur.com/S6bXGaM.png)
