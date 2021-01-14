@@ -1,9 +1,12 @@
 ## Spel design op Miro
 Tijdens de eerste week (07-12-2020 t/m 11-12-2020) van het project hebben we onze ideeën uitgewerkt op Miro.
 
+<details>
 <summary>
 Storyboard van het eerste idee van ons spel:
+</summary>
 [[/images/sprint0/miro/storyboard.png|storyboard]]
+</details>
 
 Design ideeën van Lisa:
 [[/images/sprint0/miro/lisa1.jpg|lisa1]]
@@ -12,6 +15,6 @@ Design ideeën van Lisa:
 
 Design ideeën van Tom:
 [[/images/sprint0/miro/tom1.png|tom1]]
-</summary>
+
 
 ## Paper prototype
