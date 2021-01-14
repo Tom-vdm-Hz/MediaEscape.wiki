@@ -6,3 +6,6 @@
 * De vragen zijn aangepast:
   * Vragen worden op een andere manier geladen.
   * We hebben besloten om naast vragen over nepnieuws ook andere vragen over mediawijsheid te stellen.
+  * Vraag verdwijnt na het goed beantwoorden van de vraag.
+  * Als beide vragen goed beantwoord zijn kun je de kamer verlaten en krijg je één getal van de code.
+*
