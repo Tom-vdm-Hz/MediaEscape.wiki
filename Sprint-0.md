@@ -25,17 +25,19 @@ Design ideeën van Tom:
 </details>
 
 ## Paper prototype
-Op vrijdag (11-12-2020) hebben we de paper prototype gepresenteerd op basisschool de Regenboog in Middelburg. Vergeleken met de eerste design en het storyboard is het spel totaal veranderd. Het spel heeft een 'first person point of view', je loopt met de pijltjes toetsen, vragen worden 
+Op vrijdag (11-12-2020) hebben we de paper prototype gepresenteerd op basisschool de Regenboog in Middelburg. Vergeleken met de eerste design en het storyboard is het spel totaal veranderd. Het spel heeft een 'first person point of view', je loopt door de gangen van een hotel en gaat in kamers om vragen over nepnieuws te beantwoorden., je loopt met de pijltjes toetsen, de muis wordt gebruikt voor klikbare elemeten zoals deuren openen en vragen beantwoorden.
 
-
-
-Hoofdvragen gesteld op deze feedback sessie:
+Hoofdvragen gesteld op tijdens de feedback sessie:
 1. Is het doel van het spel duidelijk?
 1. Mis je bepaalde dingen in het spel?
 1. Wat zou je graag nog in het spel willen zien?
 
-Belagrijke feedback die we terug hebben gehad:
+Belangrijke feedback die we terug hebben gehad:
 1. Voor ieder groepje dat feedback gegeven heeft was het doel van het spel duidelijk.
 1. Sommige kinderen willen graag met een karakter kunnen lopen.
 1. Kinderen willen in de kamers van het hotel kunnen speuren naar vragen, in plaats van de vragen voor je laten verschijnen als je een kamer binnen gaat.
 1. lopen met WASD-toetsen is de voorkeur van veel kinderen.
+
+<details>
+<summary>Paper prototype</summary>
+</details>
