@@ -30,7 +30,7 @@ Belangrijke feedback die we terug hebben gehad:
 1. Voor ieder groepje dat feedback gegeven heeft was het doel van het spel duidelijk.
 1. Sommige kinderen willen graag met een karakter kunnen lopen.
 1. Kinderen willen in de kamers van het hotel kunnen speuren naar vragen, in plaats van de vragen voor je laten verschijnen als je een kamer binnen gaat.
-1. lopen met WASD-toetsen is de voorkeur van veel kinderen.
+1. Lopen met WASD-toetsen is de voorkeur van veel kinderen.
 
 <details>
 <summary>Alles dat we gebruikt hebben voor de paper prototype:</summary>
