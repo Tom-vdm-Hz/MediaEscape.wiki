@@ -11,6 +11,10 @@
 [[/images/sprint2/startscreen.png|Startscreen]]
 </details>
 <details>
+<summary>Uitlegscherm:</summary>
+[[/images/sprint2/explain.png|Helpscreen]]
+</details>
+<details>
 <summary>Karakters:</summary>
 [[/images/sprint2/charA.png|charA]]
 [[/images/sprint2/charB.png|charB]]
