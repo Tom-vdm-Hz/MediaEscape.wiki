@@ -25,7 +25,7 @@
 </details>
 <details>
 <summary>Voorbeeld kamer:</summary>
-[[/images/sprint2/exampleroom.png|Room example]]
+[[/images/sprint2/roomexample.png|Room example]]
 </details>
 <details>
 <summary>Voorbeeld vraag:</summary>
