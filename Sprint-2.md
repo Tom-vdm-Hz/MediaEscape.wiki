@@ -10,3 +10,8 @@
 <summary>Startscherm:</summary>
 [[/images/sprint2/startscreen.png|Startscreen]]
 </details>
+<details>
+<summary>Karakters:</summary>
+[[/images/sprint2/charA.png|charA]]
+[[/images/sprint2/charB.png|charB]]
+</details>
