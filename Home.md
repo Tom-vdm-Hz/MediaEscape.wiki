@@ -1,1 +1,3 @@
-Welcome to the MediaEscape wiki!
+#Welkom op de MediaEscape wiki!
+
+*uitleg media escape*
