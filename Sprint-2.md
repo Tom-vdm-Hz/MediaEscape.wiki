@@ -1,0 +1,12 @@
+## Veranderingen en nieuwe elementen in het spel
+* Startscherm werkt nu met bootstrap.
+* Karakter is geüpdatet, er zijn nu twee speelbare karakters.
+* Karakters kunnen nu lopen door het laden van images.
+* Vragen kunnen in kamers verstopt worden.
+* In de kamers kunnen nu vragen geladen worden door op de juiste plek te klikken.
+* Vragen kunnen goed of fout beantwoord worden.
+
+<details>
+<summary>Startscherm:</summary>
+[[/images/sprint2/startscreen.png|Startscreen]]
+</details>

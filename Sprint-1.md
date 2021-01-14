@@ -1,4 +1,4 @@
-## Veranderingen en nieuwe elementen in het spel.
+## Veranderingen en nieuwe elementen in het spel
 * Aanzicht spel is verandert van "first person point of view" naar "second person point of view".
 * Er is nu een speelbaar karakter.
 * Karakter kan lopen met de WASD-toetsen.
