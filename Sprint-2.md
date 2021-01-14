@@ -15,3 +15,7 @@
 [[/images/sprint2/charA.png|charA]]
 [[/images/sprint2/charB.png|charB]]
 </details>
+<details>
+<summary>Animatie:</summary>
+[[/images/sprint2/charBWalkCycle.gif|Walkcycle]]
+</details>
