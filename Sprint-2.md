@@ -1,6 +1,6 @@
 ## Veranderingen en nieuwe elementen in het spel
 * Startscherm werkt nu met bootstrap.
-* Karakter is geüpdatet, er zijn nu twee speelbare karakters.
+* Karakter is geüpdatet, er zijn nu twee speelbare karakters, het karakter kan op dit moment nog niet gekozen worden.
 * Karakters kunnen nu lopen door het laden van images.
 * Vragen kunnen in kamers verstopt worden.
 * In de kamers kunnen nu vragen geladen worden door op de juiste plek te klikken.
@@ -22,4 +22,12 @@
 <details>
 <summary>Animatie:</summary>
 [[/images/sprint2/charBWalkCycle.gif|Walkcycle]]
+</details>
+<details>
+<summary>Voorbeeld kamer:</summary>
+[[/images/sprint2/exampleroom.png|Room example]]
+</details>
+<details>
+<summary>Voorbeeld vraag:</summary>
+[[/images/sprint2/questionexample.png|Question example]]
 </details>
