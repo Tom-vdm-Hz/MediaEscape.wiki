@@ -35,4 +35,12 @@ Belangrijke feedback die we terug hebben gehad:
 <details>
 <summary>Alles dat we gebruikt hebben voor de paper prototype:</summary>
 [[/images/sprint0/paperprototype/taken.jpg|taken]]
+[[/images/sprint0/paperprototype/knoppen.jpg|knoppen]]
+[[/images/sprint0/paperprototype/uitleg.jpg|uitleg]]
+[[/images/sprint0/paperprototype/browser.jpg|browser]]
+[[/images/sprint0/paperprototype/gang.jpg|gang]]
+[[/images/sprint0/paperprototype/deur.jpg|deur]]
+[[/images/sprint0/paperprototype/voorbeeldvraag.jpg|voorbeeld vraag]]
+[[/images/sprint0/paperprototype/voorkluis.jpg|voor kluis]]
+[[/images/sprint0/paperprototype/inkluis.jpg|in kluis]]
 </details>
