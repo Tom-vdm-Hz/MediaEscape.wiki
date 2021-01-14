@@ -1,5 +1,4 @@
 ## Spel design op Miro
-
 Tijdens de eerste week (07-12-2020 t/m 11-12-2020) van het project hebben we onze ideeën uitgewerkt op Miro.
 
 <details>
@@ -26,3 +25,17 @@ Design ideeën van Tom:
 </details>
 
 ## Paper prototype
+Op vrijdag (11-12-2020) hebben we de paper prototype gepresenteerd op basisschool de Regenboog in Middelburg. Vergeleken met de eerste design en het storyboard is het spel totaal veranderd. Het spel heeft een 'first person point of view', je loopt met de pijltjes toetsen, vragen worden 
+
+
+
+Hoofdvragen gesteld op deze feedback sessie:
+1. Is het doel van het spel duidelijk?
+1. Mis je bepaalde dingen in het spel?
+1. Wat zou je graag nog in het spel willen zien?
+
+Belagrijke feedback die we terug hebben gehad:
+1. Voor ieder groepje dat feedback gegeven heeft was het doel van het spel duidelijk.
+1. Sommige kinderen willen graag met een karakter kunnen lopen.
+1. Kinderen willen in de kamers van het hotel kunnen speuren naar vragen, in plaats van de vragen voor je laten verschijnen als je een kamer binnen gaat.
+1. lopen met WASD-toetsen is de voorkeur van veel kinderen.
